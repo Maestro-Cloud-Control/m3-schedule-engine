@@ -142,4 +142,4 @@ This project is part of the Maestro Cloud Control ecosystem.
 
 ## Links
 
-- [GitLab Repository](https://git.epam.com/epmc-eoos/m3-schedule-engine)
+- [GitHub Repository](https://github.com/Maestro-Cloud-Control/m3-schedule-engine)
